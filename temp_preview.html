@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>گھر کے ذائقے - ہوم ڈلیوری سروس</title>
+    <meta name="description" content="گھر کے بنے ہوئے خالص اور لذیذ پاکستانی کھانوں کی ہوم ڈلیوری">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">گھر کے ذائقے</div>
+        <nav>
+            <a href="#home">ہوم</a>
+            <a href="#menu">مینو</a>
+            <a href="#about">ہمارے بارے میں</a>
+            <a href="#contact">رابطہ</a>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <h1>خالص گھریلو ذائقہ، اب آپ کے گھر</h1>
+        <p>ہم لائے ہیں آپ کے لیے گھر کے بنے ہوئے تازہ اور لذیذ پاکستانی کھانے۔ وہی ذائقہ جو آپ کی ماں کے ہاتھ کا ہوتا ہے۔</p>
+        <a href="#menu" class="btn">آرڈر کریں</a>
+    </section>
+
+    <main>
+        <h2 class="section-title">ہمارا خاص مینو</h2>
+        <div id="menu" class="menu-grid">
+            
+            <div class="menu-item">
+                <div class="menu-img" style="background-image: url('assets/mutton_biryani_premium.png')"></div>
+                <div class="menu-info">
+                    <h3>شاہی مٹن بریانی</h3>
+                    <p>خاص مصالحوں اور پریمیم مٹن کے ساتھ تیار کی گئی خوشبودار بریانی۔</p>
+                    <div class="price">Rs. 850</div>
+                </div>
+            </div>
+
+            <div class="menu-item">
+                <div class="menu-img" style="background-image: url('assets/chicken_karahi_premium.png')"></div>
+                <div class="menu-info">
+                    <h3>دیسی چکن کڑاہی</h3>
+                    <p>تازہ چکن اور دیسی گھی میں تیار کی گئی لاجواب کڑاہی۔</p>
+                    <div class="price">Rs. 1200 (نصف کلو)</div>
+                </div>
+            </div>
+
+            <div class="menu-item">
+                <div class="menu-img" style="background-image: url('assets/beef_nihari_premium.png')"></div>
+                <div class="menu-info">
+                    <h3>لذیذ نہاری</h3>
+                    <p>گائے کے بونگ کے گوشت اور خاص نہاری مصالحوں کے ساتھ رات بھر پکائی گئی۔</p>
+                    <div class="price">Rs. 700</div>
+                </div>
+            </div>
+
+            <div class="menu-item">
+                <div class="menu-img" style="background-image: url('assets/kheer_dessert_premium.png')"></div>
+                <div class="menu-info">
+                    <h3>زعفرانی کھیر</h3>
+                    <p>خالص دودھ، چاول اور زعفران سے بنی روایتی میٹھی ڈش۔</p>
+                    <div class="price">Rs. 300</div>
+                </div>
+            </div>
+
+        </div>
+
+        <section id="about" class="about">
+            <h2>ہمارا مقصد</h2>
+            <p>میرا مشن آپ تک وہ ذائقہ پہنچانا ہے جو بازار کے کھانوں میں نہیں ملتا۔ میں تمام کھانے مکمل صفائی اور خالص اجزاء کے ساتھ اپنے گھر کے کچن میں تیار کرتی ہوں۔ ہم کوالٹی پر کبھی سمجھوتہ نہیں کرتے۔</p>
+        </section>
+    </main>
+
+    <footer id="contact">
+        <p>&copy; 2026 گھر کے ذائقے - تمام حقوق محفوظ ہیں۔</p>
+        <p>رابطہ نمبر: 0300-1234567</p>
+    </footer>
+
+    <a href="https://wa.me/923001234567" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+        <span>📱</span>
+    </a>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('nav a').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
